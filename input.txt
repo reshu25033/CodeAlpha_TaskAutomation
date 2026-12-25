@@ -1,0 +1,3 @@
+Hello team, contact rahul@example.com or priya.sharma@college.ac.in.
+HR: hr@company.co, duplicate: Rahul@example.com
+Invalid ones: abc@, @xyz.com, hello.com
